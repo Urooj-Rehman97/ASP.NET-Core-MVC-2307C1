@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2307c1)\\model_binding_with_form\\model_binding_with_form\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|solutionrelative:model_binding_with_form\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2307c1)\\model_binding_with_form\\model_binding_with_form\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|solutionrelative:model_binding_with_form\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2307c1)\\model_binding_with_form\\model_binding_with_form\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|solutionrelative:model_binding_with_form\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2307c1)\\model_binding_with_form\\model_binding_with_form\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|solutionrelative:model_binding_with_form\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2307c1)\\model_binding_with_form\\model_binding_with_form\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|solutionrelative:model_binding_with_form\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2307c1)\\model_binding_with_form\\model_binding_with_form\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|solutionrelative:model_binding_with_form\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|c:\\users\\urooj\\desktop\\accp\\hdse-i(accp prime 2.0)\\asp.net lectures\\asp.net lectures (2307c1)\\model_binding_with_form\\model_binding_with_form\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4E608DA-B1B9-42F7-ADD3-FF45F0E3D463}|Model_Binding_with_Form\\Model_Binding_with_Form.csproj|solutionrelative:model_binding_with_form\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Model_Binding_with_Form\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Model_Binding_with_Form\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-20T07:16:19.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Model_Binding_with_Form\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Model_Binding_with_Form\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-20T07:03:32.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Model_Binding_with_Form\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Model_Binding_with_Form\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-20T06:57:39.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Model_Binding_with_Form\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Model_Binding_with_Form\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-17T06:48:11.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Model_Binding_with_Form\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Models\\User.cs",
+              "RelativeToolTip": "Model_Binding_with_Form\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T06:33:06.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Model_Binding_with_Form\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Model_Binding_with_Form\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T06:30:31.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Model_Binding_with_Form\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Model_Binding_with_Form\\Model_Binding_with_Form\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Model_Binding_with_Form\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-17T06:29:34.377Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

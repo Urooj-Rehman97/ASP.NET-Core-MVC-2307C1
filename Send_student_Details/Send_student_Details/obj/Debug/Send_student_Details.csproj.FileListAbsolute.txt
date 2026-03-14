@@ -1,0 +1,11 @@
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\obj\Debug\Send_student_Details.csproj.AssemblyReference.cache
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\obj\Debug\Send_student_Details.Form1.resources
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\obj\Debug\Send_student_Details.Properties.Resources.resources
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\obj\Debug\Send_student_Details.csproj.GenerateResource.cache
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\obj\Debug\Send_student_Details.csproj.CoreCompileInputs.cache
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\bin\Debug\Send_student_Details.exe.config
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\bin\Debug\Send_student_Details.exe
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\bin\Debug\Send_student_Details.pdb
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\obj\Debug\Send_student_Details.Form2.resources
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\obj\Debug\Send_student_Details.exe
+C:\Users\urooj\source\repos\Send_student_Details\Send_student_Details\obj\Debug\Send_student_Details.pdb

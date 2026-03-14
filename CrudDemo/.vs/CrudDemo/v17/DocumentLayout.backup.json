@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\urooj\\source\\repos\\CrudDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC95EF3-F94A-4113-BC61-5A401FA3E722}|CrudDemo\\CrudDemo.csproj|c:\\users\\urooj\\source\\repos\\cruddemo\\cruddemo\\models\\stddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC95EF3-F94A-4113-BC61-5A401FA3E722}|CrudDemo\\CrudDemo.csproj|solutionrelative:cruddemo\\models\\stddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StdDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\source\\repos\\CrudDemo\\CrudDemo\\Models\\StdDbContext.cs",
+              "RelativeDocumentMoniker": "CrudDemo\\Models\\StdDbContext.cs",
+              "ToolTip": "C:\\Users\\urooj\\source\\repos\\CrudDemo\\CrudDemo\\Models\\StdDbContext.cs",
+              "RelativeToolTip": "CrudDemo\\Models\\StdDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T05:12:32.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

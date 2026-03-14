@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace CrudApplication.Models;
+
+public partial class Student
+{
+    public string StdId { get; set; } = null!;
+
+    public string StdName { get; set; } = null!;
+
+    public string StdEmail { get; set; } = null!;
+
+    public string Semester { get; set; } = null!;
+}

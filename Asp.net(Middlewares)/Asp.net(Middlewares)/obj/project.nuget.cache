@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "bdWbbvhrDjs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\urooj\\Desktop\\ACCP\\HDSE-I(ACCP PRIME 2.0)\\ASP.NET Lectures\\ASP.NET Lectures (2307C1)\\Asp.net(Middlewares)\\Asp.net(Middlewares)\\Asp.net(Middlewares).csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\urooj\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\urooj\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\urooj\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\urooj\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

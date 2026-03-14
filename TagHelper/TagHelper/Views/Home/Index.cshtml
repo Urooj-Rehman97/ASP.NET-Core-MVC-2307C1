@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+<h4>Anchor Tag</h4>
+<a href="/Home/Contact">Contact Page</a>
+<br />
+<h4>Using Tag Helper</h4>
+<a asp-controller="Home" asp-action="Contact">Contact Page</a>
+<br /><br />
+<img src="~/images/frontend.jfif" width="50%" />
+<br /><br />
+<img src="~/images/frontend.jfif" asp-append-version="true" width="50%" />
+

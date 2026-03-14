@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\urooj\\source\\repos\\PartialviewASPCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8BE1A4-D0BE-4736-83DF-E846CF0C934A}|PartialviewASPCore\\PartialviewASPCore.csproj|c:\\users\\urooj\\source\\repos\\partialviewaspcore\\partialviewaspcore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE8BE1A4-D0BE-4736-83DF-E846CF0C934A}|PartialviewASPCore\\PartialviewASPCore.csproj|solutionrelative:partialviewaspcore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8BE1A4-D0BE-4736-83DF-E846CF0C934A}|PartialviewASPCore\\PartialviewASPCore.csproj|c:\\users\\urooj\\source\\repos\\partialviewaspcore\\partialviewaspcore\\views\\_student.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE8BE1A4-D0BE-4736-83DF-E846CF0C934A}|PartialviewASPCore\\PartialviewASPCore.csproj|solutionrelative:partialviewaspcore\\views\\_student.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\source\\repos\\PartialviewASPCore\\PartialviewASPCore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartialviewASPCore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\source\\repos\\PartialviewASPCore\\PartialviewASPCore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PartialviewASPCore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-13T07:31:08.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Student.cshtml",
+              "DocumentMoniker": "C:\\Users\\urooj\\source\\repos\\PartialviewASPCore\\PartialviewASPCore\\Views\\_Student.cshtml",
+              "RelativeDocumentMoniker": "PartialviewASPCore\\Views\\_Student.cshtml",
+              "ToolTip": "C:\\Users\\urooj\\source\\repos\\PartialviewASPCore\\PartialviewASPCore\\Views\\_Student.cshtml",
+              "RelativeToolTip": "PartialviewASPCore\\Views\\_Student.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-13T07:30:01.016Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

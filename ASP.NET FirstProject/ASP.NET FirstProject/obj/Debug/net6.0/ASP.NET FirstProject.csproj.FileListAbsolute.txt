@@ -1,0 +1,30 @@
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\bin\Debug\net6.0\appsettings.json
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\bin\Debug\net6.0\ASP.NET FirstProject.staticwebassets.runtime.json
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\bin\Debug\net6.0\ASP.NET FirstProject.exe
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\bin\Debug\net6.0\ASP.NET FirstProject.deps.json
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\bin\Debug\net6.0\ASP.NET FirstProject.runtimeconfig.json
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\bin\Debug\net6.0\ASP.NET FirstProject.dll
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\bin\Debug\net6.0\ASP.NET FirstProject.pdb
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ASP.NET FirstProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ASP.NET FirstProject.AssemblyInfoInputs.cache
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ASP.NET FirstProject.AssemblyInfo.cs
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ASP.NET FirstProject.csproj.CoreCompileInputs.cache
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ASP.NET FirstProject.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ASP.NET FirstProject.RazorAssemblyInfo.cache
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ASP.NET FirstProject.RazorAssemblyInfo.cs
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\staticwebassets\msbuild.ASP.NET FirstProject.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\staticwebassets\msbuild.build.ASP.NET FirstProject.props
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.ASP.NET FirstProject.props
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.ASP.NET FirstProject.props
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\scopedcss\bundle\ASP.NET FirstProject.styles.css
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\scopedcss\projectbundle\ASP.NET FirstProject.bundle.scp.css
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ASP.NET FirstProject.dll
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\refint\ASP.NET FirstProject.dll
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ASP.NET FirstProject.pdb
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ASP.NET FirstProject.genruntimeconfig.cache
+C:\Users\urooj\source\repos\ASP.NET FirstProject\ASP.NET FirstProject\obj\Debug\net6.0\ref\ASP.NET FirstProject.dll

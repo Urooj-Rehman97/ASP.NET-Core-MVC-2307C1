@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\urooj\\source\\repos\\Send_student_Details\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C7A048D-A5E5-4687-AC1B-0607B0FB52DB}|Send_student_Details\\Send_student_Details.csproj|c:\\users\\urooj\\source\\repos\\send_student_details\\send_student_details\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C7A048D-A5E5-4687-AC1B-0607B0FB52DB}|Send_student_Details\\Send_student_Details.csproj|solutionrelative:send_student_details\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C7A048D-A5E5-4687-AC1B-0607B0FB52DB}|Send_student_Details\\Send_student_Details.csproj|C:\\Users\\urooj\\source\\repos\\Send_student_Details\\send_student_details\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C7A048D-A5E5-4687-AC1B-0607B0FB52DB}|Send_student_Details\\Send_student_Details.csproj|solutionrelative:send_student_details\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C7A048D-A5E5-4687-AC1B-0607B0FB52DB}|Send_student_Details\\Send_student_Details.csproj|C:\\Users\\urooj\\source\\repos\\Send_student_Details\\send_student_details\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C7A048D-A5E5-4687-AC1B-0607B0FB52DB}|Send_student_Details\\Send_student_Details.csproj|solutionrelative:send_student_details\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C7A048D-A5E5-4687-AC1B-0607B0FB52DB}|Send_student_Details\\Send_student_Details.csproj|C:\\Users\\urooj\\source\\repos\\Send_student_Details\\send_student_details\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C7A048D-A5E5-4687-AC1B-0607B0FB52DB}|Send_student_Details\\Send_student_Details.csproj|solutionrelative:send_student_details\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\source\\repos\\Send_student_Details\\Send_student_Details\\Form2.cs",
+              "RelativeDocumentMoniker": "Send_student_Details\\Form2.cs",
+              "ToolTip": "C:\\Users\\urooj\\source\\repos\\Send_student_Details\\Send_student_Details\\Form2.cs",
+              "RelativeToolTip": "Send_student_Details\\Form2.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAQwCEAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-11T06:58:51.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\urooj\\source\\repos\\Send_student_Details\\Send_student_Details\\Form2.cs",
+              "RelativeDocumentMoniker": "Send_student_Details\\Form2.cs",
+              "ToolTip": "C:\\Users\\urooj\\source\\repos\\Send_student_Details\\Send_student_Details\\Form2.cs [Design]",
+              "RelativeToolTip": "Send_student_Details\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-12-11T06:55:20.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\source\\repos\\Send_student_Details\\Send_student_Details\\Form1.cs",
+              "RelativeDocumentMoniker": "Send_student_Details\\Form1.cs",
+              "ToolTip": "C:\\Users\\urooj\\source\\repos\\Send_student_Details\\Send_student_Details\\Form1.cs",
+              "RelativeToolTip": "Send_student_Details\\Form1.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAjwCcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T06:44:04.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\urooj\\source\\repos\\Send_student_Details\\Send_student_Details\\Form1.cs",
+              "RelativeDocumentMoniker": "Send_student_Details\\Form1.cs",
+              "ToolTip": "C:\\Users\\urooj\\source\\repos\\Send_student_Details\\Send_student_Details\\Form1.cs [Design]",
+              "RelativeToolTip": "Send_student_Details\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T06:40:03.924Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
